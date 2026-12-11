@@ -160,8 +160,8 @@ KSCB is constructed from de-identified, replay-validated human-play records:
 
 | Split source | Complete units | Decision points |
 | --- | ---: | ---: |
-| GuanDan promotion matches | 899 matches | 840,194 |
-| GuanDan replay-validated rounds | 10,738 rounds | 884,272 |
+| GuanDan promotion matches | 1,305 matches | 1,217,604 |
+| GuanDan completed rounds | 14,878 rounds | 1,222,259 |
 | DouDizhu games | 947 games | 28,083 |
 
 The current manuscript states that processed KSCB records are planned for release under CC BY-NC 4.0. Original logs, identity mappings, and account, device, network, chat, or other identifying fields remain private. Gin Rummy uses the public Arkadium dataset after the same replay-validation procedure.

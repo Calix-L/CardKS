@@ -21,10 +21,10 @@ The table below reports the scale of the complete GuanDan promotion matches and 
 
 | Game | Collection | Size | Decision Points | Decisions per Unit |
 | --- | --- | ---: | ---: | ---: |
-| GuanDan | Complete promotion matches | 899 matches / 10,218 internal rounds | 840,194 | 934.59 per match |
+| GuanDan | Complete promotion matches | 1,305 matches / 14,823 internal rounds | 1,217,604 | 933.03 per match |
 | DouDizhu | Complete games | 947 games | 28,083 | 29.65 per game |
 
-The 899 complete GuanDan promotion matches contain 10,218 internal rounds.
+The 1,305 complete GuanDan promotion matches contain 14,823 internal rounds.
 
 ## GuanDan Data Format
 
